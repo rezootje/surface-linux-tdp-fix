@@ -6,7 +6,7 @@ PL1=15000000
 PL2=25000000
 
 if [ "$EUID" -ne 0 ]; then 
-  echo "Please run as root"
+  echo "OI! I need extra permissions over 'ere! (Please use sudo/root)"
   exit
 fi
 

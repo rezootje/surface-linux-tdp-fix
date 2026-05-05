@@ -1,0 +1,11 @@
+[Unit]
+Description=Surface Laptop 4 TDP Stabilization
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/surface-tdp-fix.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

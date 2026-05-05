@@ -1,4 +1,4 @@
-# Surface Intel TDP Fix
+# Surface Intel TDP Fix on Linux
 ### WARNING: This has only been slightly tested on a Surface Laptop 4 running Pop!OS. Use at your own risk. 
 *most likely* Fixes the "200MHz death spiral" on Surface devices running Linux. 
 

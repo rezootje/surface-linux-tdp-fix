@@ -1,5 +1,5 @@
 #!/bin/bash
-# Description: Sets stable power limits for Surface Laptop 4 Intel
+# Description: Sets stable power limits for Surface Devices on Linux.
 # PL1 (Long-term) = 15W | PL2 (Short-term) = 25W
 
 PL1=15000000

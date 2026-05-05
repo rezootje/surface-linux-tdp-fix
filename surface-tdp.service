@@ -1,5 +1,5 @@
 [Unit]
-Description=Surface Laptop 4 TDP Stabilization
+Description=Surface TDP Stabilization
 After=multi-user.target
 
 [Service]

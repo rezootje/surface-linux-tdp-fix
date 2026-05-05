@@ -1,12 +1,12 @@
-# Surface Laptop 4 Intel TDP Fix
-
-Fixes the "200MHz death spiral" on Surface Laptop 4 devices running Linux. 
+# Surface Intel TDP Fix
+### WARNING: This has only been slightly tested on a Surface Laptop 4 running Pop!OS. Use at your own risk. 
+*most likely* Fixes the "200MHz death spiral" on Surface devices running Linux. 
 
 ## The Problem
-Surface firmware pulls a hard-coded 200MHz throttle (PROCHOT) when the chassis or VRMs hit a specific temperature. Pop!_OS and other distros often try to push the CPU to 60W, which triggers this panic almost instantly.
+Surface firmware pulls a hard-coded 200MHz throttle (PROCHOT) when the chassis or VRMs hit a specific temperature. Most linux distro's often try to push the CPU to 60W, which triggers this panic almost instantly when under load.
 
 ## The Solution
-This script caps the CPU power at **15W (PL1)** and **25W (PL2)**. This keeps the device cool enough to stay fast without ever tripping the 200MHz firmware brake.
+This script caps the CPU power at **15W (PL1)** and **25W (PL2)**. This should fix any issues and prevent the panic from happening.
 
 ## Installation
 1. Clone this repo.

@@ -2,6 +2,7 @@
 # Description: Sets stable power limits for Surface Devices on Linux.
 # PL1 (Long-term) = 15W | PL2 (Short-term) = 25W
 
+# Adjust first two numbers (15 and 25) ONLY to your system
 PL1=15000000
 PL2=25000000
 
